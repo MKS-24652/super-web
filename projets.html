@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projets — Portfolio</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav>
+    <div class="nav-contenu">
+
+      <a href="../index.html" class="nav-logo">Maimouna Kane<span></span>SOW</a>
+
+      <ul class="nav-liens" id="navLiens">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../index.html#apropos">À propos</a></li>
+        <li><a href="../index.html#competences">Compétences</a></li>
+        <li><a href="../index.html#experiences">Expériences</a></li>
+        <li><a href="projets.html" class="actif">Projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </nav>
+
+
+  <!-- ========== EN-TÊTE ========== -->
+  <div class="en-tete-page">
+    <div class="conteneur">
+      <h1>Mes Projets</h1>
+      <p>Tous mes projets réalisés en cours et en dehors</p>
+
+      <!-- Recherche par mots-clés -->
+      <form class="recherche-barre" onsubmit="return false;">
+        <input
+          type="search"
+          id="rechercheInput"
+          class="recherche-input"
+          placeholder="Rechercher : PHP, HTML, MySQL…"
+          aria-label="Rechercher un projet"
+        />
+        <button type="button" class="btn btn-bleu" onclick="filtrerProjets()">
+          Chercher
+        </button>
+      </form>
+
+      <!-- Filtres par catégorie -->
+      <div class="filtres" id="filtres">
+        <button class="filtre-btn actif" data-filtre="tous">Tous</button>
+        <button class="filtre-btn" data-filtre="php">PHP / MySQL</button>
+        <button class="filtre-btn" data-filtre="html-css">HTML / CSS</button>
+        <button class="filtre-btn" data-filtre="javascript">JavaScript</button>
+        <button class="filtre-btn" data-filtre="java">Java</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ========== LISTE DES PROJETS ========== -->
+  <div class="conteneur">
+
+    <p id="compteur" style="margin-top: 30px; font-size: 0.85rem; color: #6B7280;"></p>
+
+    <div class="projets-liste" id="projetsListe">
+
+      <!-- Projet 1 -->
+      <div class="projet-carte"
+           data-categorie="php"
+           data-mots="php mysql gestion etudiant base données crud formulaire">
+        <div class="projet-image">📋</div>
+        <div class="projet-corps">
+          <h3>Gestion d'étudiants</h3>
+          <p>Application web pour gérer les étudiants d'une école : ajout, modification, suppression et affichage.</p>
+          <div class="tags" style="margin-bottom: 12px;">
+            <span class="tag">PHP</span>
+            <span class="tag">MySQL</span>
+            <span class="tag tag-gris">CRUD</span>
+          </div>
+          <a href="#" class="projet-lien">Voir le code →</a>
+        </div>
+      </div>
+
+      <!-- Projet 2 -->
+      <div class="projet-carte"
+           data-categorie="html-css"
+           data-mots="html css site vitrine association responsive design">
+        <div class="projet-image" style="background: linear-gradient(135deg,#064E3B,#10B981);">🌐</div>
+        <div class="projet-corps">
+          <h3>Site vitrine</h3>
+          <p>Site web responsive pour une association étudiante avec page d'accueil, présentation et contact.</p>
+          <div class="tags" style="margin-bottom: 12px;">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag tag-gris">Flexbox</span>
+          </div>
+          <a href="#" class="projet-lien">Voir le code →</a>
+        </div>
+      </div>
+
+      <!-- Projet 3 -->
+      <div class="projet-carte"
+           data-categorie="javascript"
+           data-mots="javascript calculatrice html css js">
+        <div class="projet-image" style="background: linear-gradient(135deg,#4C1D95,#7C3AED);">🧮</div>
+        <div class="projet-corps">
+          <h3>Calculatrice</h3>
+          <p>Calculatrice basique réalisée avec HTML, CSS et JavaScript, avec gestion des opérations arithmétiques.</p>
+          <div class="tags" style="margin-bottom: 12px;">
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML/CSS</span>
+          </div>
+          <a href="#" class="projet-lien">Voir le code →</a>
+        </div>
+      </div>
+
+      <!-- Projet 4 -->
+      <div class="projet-carte"
+           data-categorie="php"
+           data-mots="php mysql blog articles commentaires connexion session">
+        <div class="projet-image" style="background: linear-gradient(135deg,#7C2D12,#EA580C);">📝</div>
+        <div class="projet-corps">
+          <h3>Mini blog</h3>
+          <p>Blog simple en PHP/MySQL avec système d'authentification, création et affichage d'articles.</p>
+          <div class="tags" style="margin-bottom: 12px;">
+            <span class="tag">PHP</span>
+            <span class="tag">MySQL</span>
+            <span class="tag tag-gris">Session</span>
+          </div>
+          <a href="#" class="projet-lien">Voir le code →</a>
+        </div>
+      </div>
+
+      <!-- Projet 5 -->
+      <div class="projet-carte"
+           data-categorie="java"
+           data-mots="java algorithme tri liste tableau programmation">
+        <div class="projet-image" style="background: linear-gradient(135deg,#0C4A6E,#0EA5E9);">☕</div>
+        <div class="projet-corps">
+          <h3>Algorithmes de tri (Java)</h3>
+          <p>Implémentation de plusieurs algorithmes de tri (bulles, insertion, sélection) avec comparaison des performances.</p>
+          <div class="tags" style="margin-bottom: 12px;">
+            <span class="tag">Java</span>
+            <span class="tag tag-gris">Algorithmique</span>
+          </div>
+          <a href="#" class="projet-lien">Voir le code →</a>
+        </div>
+      </div>
+
+      <!-- Projet 6 -->
+      <div class="projet-carte"
+           data-categorie="html-css"
+           data-mots="html css portfolio personnel design responsive">
+        <div class="projet-image" style="background: linear-gradient(135deg,#1E3A8A,#2563EB);">🎨</div>
+        <div class="projet-corps">
+          <h3>Ce portfolio</h3>
+          <p>Mon portfolio personnel : site multipage responsive développé avec HTML5 et CSS3 purs.</p>
+          <div class="tags" style="margin-bottom: 12px;">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag tag-gris">Responsive</span>
+          </div>
+          <a href="#" class="projet-lien">Voir le code →</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Message si aucun résultat -->
+    <div class="message-vide" id="messageVide">
+      <p style="font-size: 1.1rem;">🔍 Aucun projet trouvé.</p>
+      <p style="margin-top: 8px; color: #9CA3AF;">Essayez un autre mot-clé.</p>
+      <button onclick="reinitialiser()" class="btn btn-contour" style="margin-top: 16px;">
+        Voir tous les projets
+      </button>
+    </div>
+
+  </div>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer style="margin-top: 60px;">
+    <div class="conteneur">
+      <div class="footer-contenu">
+        <div>
+          <a href="../index.html" class="footer-logo">Maimouna Kane<span></span>SOW</a>
+          <p class="footer-desc">Étudiante développeuse web en L2 Informatique à l'ESTM, Dakar.</p>
+        </div>
+        <div class="footer-liens">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-liens">
+          <h4>Liens</h4>
+          <ul>
+            <li><a href="https://github.com/votre-username" target="_blank">GitHub</a></li>
+            <li><a href="mailto:votre@email.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bas">
+        <p>© 2026 Maimouna Kane Sow — Portfolio étudiante</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <script>
+
+    // ---- Menu hamburger ----
+    const menuBtn  = document.getElementById('menuBtn');
+    const navLiens = document.getElementById('navLiens');
+    menuBtn.addEventListener('click', function () {
+      navLiens.classList.toggle('ouvert');
+    });
+
+    // ---- Recherche & filtres ----
+    var filtreCourant = 'tous';
+    var cartes = document.querySelectorAll('.projet-carte');
+    var compteur = document.getElementById('compteur');
+    var messageVide = document.getElementById('messageVide');
+
+    function filtrerProjets() {
+      var recherche = document.getElementById('rechercheInput').value.toLowerCase().trim();
+      var visible = 0;
+
+      cartes.forEach(function (carte) {
+        var titre    = carte.querySelector('h3').textContent.toLowerCase();
+        var desc     = carte.querySelector('p').textContent.toLowerCase();
+        var mots     = carte.dataset.mots || '';
+        var categorie = carte.dataset.categorie;
+        var tags     = '';
+        carte.querySelectorAll('.tag').forEach(function(t) { tags += t.textContent.toLowerCase() + ' '; });
+
+        // Vérifier correspondance texte
+        var matchTexte = !recherche ||
+          titre.includes(recherche) ||
+          desc.includes(recherche) ||
+          mots.includes(recherche) ||
+          tags.includes(recherche);
+
+        // Vérifier correspondance filtre
+        var matchFiltre = filtreCourant === 'tous' || categorie === filtreCourant;
+
+        if (matchTexte && matchFiltre) {
+          carte.style.display = '';
+          visible++;
+        } else {
+          carte.style.display = 'none';
+        }
+      });
+
+      // Mettre à jour le compteur
+      if (visible > 0) {
+        compteur.textContent = visible + ' projet' + (visible > 1 ? 's' : '') + ' trouvé' + (visible > 1 ? 's' : '');
+        messageVide.style.display = 'none';
+      } else {
+        compteur.textContent = '';
+        messageVide.style.display = 'block';
+      }
+    }
+
+    // Filtres par catégorie
+    document.querySelectorAll('.filtre-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.filtre-btn').forEach(function (b) {
+          b.classList.remove('actif');
+        });
+        btn.classList.add('actif');
+        filtreCourant = btn.dataset.filtre;
+        filtrerProjets();
+      });
+    });
+
+    // Recherche en temps réel
+    document.getElementById('rechercheInput').addEventListener('input', filtrerProjets);
+
+    function reinitialiser() {
+      document.getElementById('rechercheInput').value = '';
+      filtreCourant = 'tous';
+      document.querySelectorAll('.filtre-btn').forEach(function (b) { b.classList.remove('actif'); });
+      document.querySelector('[data-filtre="tous"]').classList.add('actif');
+      filtrerProjets();
+    }
+
+    // Afficher le compteur au chargement
+    filtrerProjets();
+
+  </script>
+
+</body>
+</html>

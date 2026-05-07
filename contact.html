@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Portfolio</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav>
+    <div class="nav-contenu">
+
+      <a href="../index.html" class="nav-logo">Maimouna Kane<span></span>SOW</a>
+
+      <ul class="nav-liens" id="navLiens">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../index.html#apropos">À propos</a></li>
+        <li><a href="../index.html#competences">Compétences</a></li>
+        <li><a href="../index.html#experiences">Expériences</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html" class="actif">Contact</a></li>
+      </ul>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </nav>
+
+
+  <!-- ========== EN-TÊTE ========== -->
+  <div class="en-tete-page">
+    <div class="conteneur">
+      <h1>Contact</h1>
+      <p>Vous avez un projet ou une question ? Écrivez-moi !</p>
+    </div>
+  </div>
+
+
+  <!-- ========== CONTENU CONTACT ========== -->
+  <section class="section">
+    <div class="conteneur">
+      <div class="contact-grille">
+
+        <!-- ---- Informations ---- -->
+        <div class="contact-info">
+          <h2>Mes coordonnées</h2>
+          <p>N'hésitez pas à me contacter. Je réponds généralement dans la journée.</p>
+
+          <div class="contact-details">
+
+            <div class="contact-ligne">
+              <span style="font-size: 1.2rem;">📧</span>
+              <div>
+                <strong>Email</strong>
+                <span>votre@email.com</span>
+              </div>
+            </div>
+
+            <div class="contact-ligne">
+              <span style="font-size: 1.2rem;">📍</span>
+              <div>
+                <strong>Localisation</strong>
+                <span>Dakar, Sénégal</span>
+              </div>
+            </div>
+
+            <div class="contact-ligne">
+              <span style="font-size: 1.2rem;">💻</span>
+              <div>
+                <strong>GitHub</strong>
+                <span>github.com/votre-username</span>
+              </div>
+            </div>
+
+            <div class="contact-ligne">
+              <span style="font-size: 1.2rem;">⏰</span>
+              <div>
+                <strong>Disponibilité</strong>
+                <span>Disponible pour des petits projets</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+
+        <!-- ---- Formulaires ---- -->
+        <div class="formulaires">
+
+          <!-- FORMULAIRE 1 : Contact simple -->
+          <div class="formulaire-carte">
+            <h3>✉️ Me contacter</h3>
+            <p>Envoyez-moi un message</p>
+
+            <form id="formuContact" novalidate>
+
+              <div class="deux-colonnes">
+                <div class="champ">
+                  <label for="c-prenom">Prénom *</label>
+                  <input type="text" id="c-prenom" name="prenom" placeholder="Votre prénom" required />
+                </div>
+                <div class="champ">
+                  <label for="c-nom">Nom *</label>
+                  <input type="text" id="c-nom" name="nom" placeholder="Votre nom" required />
+                </div>
+              </div>
+
+              <div class="champ">
+                <label for="c-email">Email *</label>
+                <input type="email" id="c-email" name="email" placeholder="votre@email.com" required />
+              </div>
+
+              <div class="champ">
+                <label for="c-sujet">Sujet *</label>
+                <input type="text" id="c-sujet" name="sujet" placeholder="Objet du message" required />
+              </div>
+
+              <div class="champ">
+                <label for="c-message">Message *</label>
+                <textarea id="c-message" name="message" rows="4" placeholder="Votre message…" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-bleu" style="width: 100%;">
+                Envoyer le message
+              </button>
+
+              <div class="succes" id="succes-contact">
+                ✅ Message envoyé ! Je vous réponds très vite.
+              </div>
+
+            </form>
+          </div>
+
+
+          <!-- FORMULAIRE 2 : Demande de projet -->
+          <div class="formulaire-carte">
+            <h3>🚀 Demande de projet</h3>
+            <p>Décrivez-moi votre projet</p>
+
+            <form id="formuProjet" novalidate>
+
+              <div class="deux-colonnes">
+                <div class="champ">
+                  <label for="p-nom">Nom *</label>
+                  <input type="text" id="p-nom" name="nom" placeholder="Votre nom" required />
+                </div>
+                <div class="champ">
+                  <label for="p-email">Email *</label>
+                  <input type="email" id="p-email" name="email" placeholder="votre@email.com" required />
+                </div>
+              </div>
+
+              <div class="champ">
+                <label for="p-titre">Titre du projet *</label>
+                <input type="text" id="p-titre" name="titre" placeholder="Ex : Site pour mon commerce" required />
+              </div>
+
+              <div class="champ">
+                <label for="p-type">Type de projet *</label>
+                <select id="p-type" name="type" required>
+                  <option value="" disabled selected>Choisissez…</option>
+                  <option value="site-vitrine">Site vitrine</option>
+                  <option value="ecommerce">Boutique en ligne</option>
+                  <option value="application">Application web</option>
+                  <option value="autre">Autre</option>
+                </select>
+              </div>
+
+              <div class="champ">
+                <label for="p-budget">Budget estimé</label>
+                <select id="p-budget" name="budget">
+                  <option value="" disabled selected>Fourchette de budget…</option>
+                  <option value="moins-100k">Moins de 100 000 FCFA</option>
+                  <option value="100k-500k">100 000 – 500 000 FCFA</option>
+                  <option value="plus-500k">Plus de 500 000 FCFA</option>
+                  <option value="a-definir">À définir ensemble</option>
+                </select>
+              </div>
+
+              <div class="champ">
+                <label for="p-description">Description *</label>
+                <textarea id="p-description" name="description" rows="4" placeholder="Décrivez votre projet…" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-bleu" style="width: 100%;">
+                Envoyer la demande
+              </button>
+
+              <div class="succes" id="succes-projet">
+                ✅ Demande reçue ! Je vous contacte sous 48h.
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="conteneur">
+      <div class="footer-contenu">
+        <div>
+          <a href="../index.html" class="footer-logo">Maimouna Kane<span></span>SOW</a>
+          <p class="footer-desc">Étudiante développeuse web en L2 Informatique à l'ESTM, Dakar.</p>
+        </div>
+        <div class="footer-liens">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-liens">
+          <h4>Liens</h4>
+          <ul>
+            <li><a href="https://github.com/votre-username" target="_blank">GitHub</a></li>
+            <li><a href="mailto:votre@email.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bas">
+        <p>© 2026 — Portfolio Maimouna Kane Sow</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <script>
+
+    // ---- Menu hamburger ----
+    var menuBtn  = document.getElementById('menuBtn');
+    var navLiens = document.getElementById('navLiens');
+    menuBtn.addEventListener('click', function () {
+      navLiens.classList.toggle('ouvert');
+    });
+
+    // ---- Formulaire contact ----
+    document.getElementById('formuContact').addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!this.checkValidity()) {
+        this.reportValidity();
+        return;
+      }
+      var btn = this.querySelector('button[type="submit"]');
+      btn.textContent = 'Envoi en cours…';
+      btn.disabled = true;
+
+      setTimeout(function () {
+        document.getElementById('succes-contact').style.display = 'block';
+        btn.textContent = '✓ Message envoyé';
+        document.getElementById('formuContact').reset();
+        setTimeout(function () {
+          document.getElementById('succes-contact').style.display = 'none';
+          btn.textContent = 'Envoyer le message';
+          btn.disabled = false;
+        }, 5000);
+      }, 1000);
+    });
+
+    // ---- Formulaire projet ----
+    document.getElementById('formuProjet').addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!this.checkValidity()) {
+        this.reportValidity();
+        return;
+      }
+      var btn = this.querySelector('button[type="submit"]');
+      btn.textContent = 'Envoi en cours…';
+      btn.disabled = true;
+
+      setTimeout(function () {
+        document.getElementById('succes-projet').style.display = 'block';
+        btn.textContent = '✓ Demande envoyée';
+        document.getElementById('formuProjet').reset();
+        setTimeout(function () {
+          document.getElementById('succes-projet').style.display = 'none';
+          btn.textContent = 'Envoyer la demande';
+          btn.disabled = false;
+        }, 5000);
+      }, 1000);
+    });
+
+  </script>
+
+</body>
+</html>
